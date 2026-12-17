@@ -1,0 +1,27 @@
+{
+  "name": "データカツヨウ｜データの活用",
+  "short_name": "データカツヨウ",
+  "description": "数をはりつけるだけで、度数分布表（階級値・相対度数・累積度数・累積相対度数）、ヒストグラムと度数折れ線、平均値・中央値・最頻値・範囲、四分位数と箱ひげ図を作ります。階級の幅とはじまりは自由に変更。2〜3つのデータを箱ひげ図・相対度数の折れ線",
+  "id": "/data-katsuyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
